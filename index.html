@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/all.min.js"
+        crossorigin="anonymous"></script> -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+
+    <title>Persnal Portfolio Website</title>
+</head>
+
+<body>
+
+    <!-- Header section -->
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="logo/logo.png" class="logo" alt="Logo">
+                <ul id="sidemenu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <i class="fas fa-times" onclick="closemenu()"></i>
+                </ul>
+                <i class="fas fa-bars" style=" padding: 22px 1%;" onclick="openmenu()"></i>
+            </nav>
+
+            <div class="header-text">
+                <p>UI/ UX Designer</p>
+                <h1>Hi, I'm <span>Pavan </span> <br>Yadav From Mumbai</h1>
+            </div>
+        </div>
+    </div>
+
+    <!-- About section -->
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <!-- Img Pick -->
+                <div class="about-col-1">
+                    <img src="img/Pavan..jpg" alt="">
+                </div>
+                <!-- Content -->
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p>My name is Pavan yadav.I am from Mumbai.
+                        I have completed my Diploma in Computer Science & Engineering with 72.66% from Azamgarh BTEUp
+                        Board Lucknow.
+                        'Currently, I am pursuing my java full stack development from Itvedant mumbai.
+                        I have basic knowledge of HTML, CSS, JavaScript, Java, React.
+                        I am interested in web development / software development / IT support.
+                        I have worked on small projects like Fitness And HealthStyle, where I learned coding, problem
+                        solving, and teamwork.
+                        I am a quick learner, hard-working, and self-motivated person.
+                        I like learning new technologies and improving my technical skills.
+                        My goal is to start my career in IT and grow with the company while contributing my best
+                        efforts.
+                    </p>
+                    <div class="tab-title">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                        <p class="tab-links" onclick="opentab('education')">Education</p>
+
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>UI/UX</span> <br>Designing Web/ App interface</li>
+                            <li><span>Web development</span> <br>Web App development</li>
+                            <li><span>HTML</span> <br>Creating structure of web pages</li>
+                            <li><span>CSS</span> <br>Styling web pages</li>
+                            <li><span>JavaScript</span> <br>Adding interactivity to web pages</li>
+                            <li><span>React</span> <br>Building user interfaces</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="experience">
+                        <ul>
+                            <li><span>Internship 2025</span> <br>Java full stack webdevelopment Itvedant Mumbai</li>
+                            <li><span>Fresher</span> <br>Not Experience</li>
+
+
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>Azad Polytechnic Azamgarh</span> <br>Computer Science & Engineering (CSE-
+                                2022-25)- 72.66%
+                            </li>
+                            <li><span>High Secondry</span> <br>B D Inter Collage Jaunpur (UP Board 2022)- 60%</li>
+                            <li><span>Secondry School</span> <br>B D Inter Collage Jaunpur (UP Board 2020)- 65.55%</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!---------------- Services -------------------->
+    <div class="services" id="services">
+        <h1 class="sub-title">My Services</h1>
+        <div class="services-list">
+            <div>
+                <i class="fa-solid fa-code fa-3x" style="margin-bottom: 30px;"></i>
+                <h1>Web Design</h1>
+                <p>Designing modern, responsive, and user-friendly websites with clean layouts and smooth navigation.
+                </p>
+                <a href="">Fitness</a>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-crop fa-3x" style="margin-bottom: 30px;"></i>
+                <h1>UI/UX Design</h1>
+                <p>Designing clean interfaces and improving user experience through intuitive and responsive design</p>
+                <a href="Fitness">Fitness</a>
+            </div>
+
+            <div>
+                <i class="fa-brands fa-app-store fa-3x" style="margin-bottom: 30px;"></i>
+                <h1>App Design</h1>
+                <p>Designing modern and user-friendly mobile app interfaces with a focus on usability and aesthetics.
+                </p>
+                <a href="Fitness">Fitness</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==========Portfolio=========== -->
+    <div id="portfolio">
+        <div class="container">
+            <h1 class="sub-title">My Work</h1>
+            <div class="work-list">
+                <div class="work">
+                    <img src="img/work1.jpg" alt="Work Image">
+                    <div class="layer">
+                        <h3>Social Media App</h3>
+                        <p>The app connected you to the talented people around the worls.
+                            Download it from play store.
+                        </p>
+                        <a href=""><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="img/work2.jpg" alt="">
+                    <div class="layer">
+                        <h3>Web Development</h3>
+                        <p>Web Development is the process of creating responsive, interactive, and functional websites
+                            or web applications.
+                            It involves front-end development (HTML, CSS, JavaScript, React) for designing user
+                            interfaces, and back-end development (Node.js, Java, PHP, Databases) for server-side logic.
+                        </p>
+                        <a href=""><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="img/work3.jpg" alt="">
+                    <div class="layer">
+                        <h3>Social Media App</h3>
+                        <p>The app connected you to the talented people around the worls.
+                            Download it from play store.
+                        </p>
+                        <a href=""><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+            </div>
+            <a href="" class="btn">See More</a>
+        </div>
+    </div>
+
+    <!-- ----------Contact--------------- -->
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title">Contact Me</h1>
+                    <p><i style="color: red;" class="fa-solid fa-paper-plane"></i> Admin@gmail.com</p>
+                    <p> <i style="color: red;" class="fa-solid fa-square-phone"></i> +91 9565879194</p>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="https://www.instagram.com"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href=""><i class="fa-brands fa-telegram"></i></a>
+                    </div>
+                    <a href="img/pavan.pdf" download class="btn btn2" class="">Download CV</a>
+                </div>
+
+                <div class="contact-right">
+                    <form name="submit-to-google-sheet">
+                        <input type="text" name="Name" placeholder="Your Name" required>
+                        <input type="email" name="Email" placeholder="Your Email" required>
+                        <textarea name="Message" rows="5" placeholder="Your Message"></textarea>
+                        <button type="submit" class="btn btn2">Submit</button>
+                    </form>
+                    <span id="msg"></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="copyright">
+            <p>2025-26 Pavan Yadav. Designed & Developed <i id="i" class="fa-solid fa-heart"></i> by Pavan. All rights
+                reserved </p>
+        </div>
+    </div>
+
+    <!-- JavaScript for tab functionality -->
+    <script>
+        let tablinks = document.getElementsByClassName("tab-links");
+        let tabcontents = document.getElementsByClassName("tab-contents");
+
+        function opentab(tabname) {
+            for (let tablink of tablinks) {
+                tablink.classList.remove("active-link");
+            }
+            for (let tabcontent of tabcontents) {
+                tabcontent.classList.remove("active-tab");
+            }
+            event.currentTarget.classList.add("active-link");
+            document.getElementById(tabname).classList.add("active-tab");
+        }
+    </script>
+
+    <script>
+        var sidemenu = document.getElementById("sidemenu");
+
+        function openmenu() {
+            sidemenu.style.right = "0";
+
+        }
+        function closemenu() {
+            sidemenu.style.right = "-200px";
+
+        }
+    </script>
+
+    <script>
+        const scriptURL = 'https://script.google.com/macros/s/AKfycbxhcCQR_pT5URIk8dDdja4MvAiPIQsbEPq460etK3qay6vKp4y1VEaizqB9m2UmIB7U/exec'
+        const form = document.forms['submit-to-google-sheet']
+        const msg = document.getElementById("msg")
+
+        form.addEventListener('submit', e => {
+            e.preventDefault()
+            fetch(scriptURL, { method: 'POST', body: new FormData(form) })
+                .then(response => {
+                    msg.innerHTML="Massage Successfully"
+                    setTimeout(function(){
+                        mas.innerHTML=""
+                    },5000)
+                    form.reset()
+                })
+                .catch(error => console.error('Error!', error.message))
+        })
+    </script>
+
+</body>
+
+</html>
