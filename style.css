@@ -527,6 +527,7 @@ nav .fas {
     #header {
         background-image: url(img/phone.png);
         height: auto;
+        margin-top: 2%;
     }
 
     nav {
@@ -537,7 +538,7 @@ nav .fas {
     .logo {
         margin-left: 0;
         width: 140px;
-        height: auto;
+        height: 70px;
     }
 
     /* Menu icon */
